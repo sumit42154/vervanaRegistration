@@ -133,9 +133,7 @@ https://vervanaregistration.onrender.com/api/vervana/register
 ## 📝 Example Request
 
 ```bash
-curl -X POST https://vervanaregistration.onrender.com/api/vervana/register \
-  -H "Content-Type: application/json" \
-  -d '{
+{
     "name":"Sumit Maurya",
     "email":"gaurav@gmail.com",
     "schno":25116011206,
